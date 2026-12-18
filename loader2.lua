@@ -49,6 +49,13 @@ local meta = {
 		script = "https://raw.githubusercontent.com/VapeVoidware/VW-Add/" .. (shared.CustomCommit and tostring(
 			shared.CustomCommit
 		) or "main") .. "/nightsintheforest.lua",
+	},
+	[10774764208] = {
+		title = "Anime Pixel Legends",
+		dev = "vwdev/animepixellegends.lua",
+		script = "https://files.vapevoidware.xyz/VapeVoidware/VW-Add/" .. (shared.CustomCommit and tostring(
+			shared.CustomCommit
+		) or "main") .. "/animepixellegends.lua",
 	}
 }
 local data = meta[game.GameId]
